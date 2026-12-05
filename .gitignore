@@ -1,0 +1,57 @@
+# 构建输出（CMake / Qt Creator / qmake / Keil / IAR）
+build/
+build-*/
+cmake-build-*/
+output/
+output_release/
+output_debug/
+output_boot/
+Objects/
+Listings/
+.metadata/
+backup/
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+.qtc_clangd/
+
+# Keil / IAR / J-Link 中间文件
+*.o
+*.obj
+*.axf
+*.elf
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+*.lnp
+*.sct
+*.htm
+*.uvguix.*
+*.uvoptx.bak
+JLinkLog*.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# 固件镜像与可执行文件（需要的话从源码重新编译）
+*.bin
+*.hex
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+
+# 压缩包 / 备份
+*.tgz
+*.zip
+*.7z
+*.rar
+*.bak
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.vs/
+.idea/
